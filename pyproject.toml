@@ -1,0 +1,21 @@
+[project]
+name = "tast1"
+version = "1.0.0"
+description = "tast1 - إدخال وعرض وتصدير البيانات"
+requires-python = ">=3.11"
+dependencies = [
+    "flet>=0.82.0",
+    "openpyxl",
+]
+
+[tool.flet]
+org = "com.mycompany"
+product = "tast1"
+company = "MyCompany"
+copyright = "Copyright (C) 2026"
+
+# صلاحيات الوصول إلى التخزين الداخلي (أندرويد)
+[tool.flet.android.permission]
+"android.permission.READ_EXTERNAL_STORAGE" = true
+"android.permission.WRITE_EXTERNAL_STORAGE" = true
+"android.permission.MANAGE_EXTERNAL_STORAGE" = true
